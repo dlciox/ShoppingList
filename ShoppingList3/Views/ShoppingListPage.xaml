@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ShoppingList3.Views.ShoppingListPage"
+             Title="Lista zakupów">
+    <ScrollView>
+        <VerticalStackLayout Padding="15" Spacing="8">
+
+            <Label Text="Dodaj nowy produkt:"
+                   FontSize="16"
+                   FontAttributes="Bold"/>
+            
+            <Label Text="Nazwa" FontSize="14"/>
+            <Entry x:Name="NameEntry"
+                   Placeholder="Nazwa produktu"
+                   FontSize="14"/>
+
+            <Label Text="Ilosć" FontSize="14"/>
+            <Entry x:Name="QuantityEntry"
+                   Placeholder="Ilość"
+                   Keyboard="Numeric"
+                   FontSize="14"/>
+
+            <Label Text="Jednostka" FontSize="14"/>
+            <Entry x:Name="UnitEntry"
+                   Placeholder="szt, kg, l"
+                   FontSize="14"/>
+
+            <Button Text="Dodaj produkt"
+                    Clicked="AddProduct"/>
+
+            <VerticalStackLayout x:Name="ProductsLayout" Spacing="8"/>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
